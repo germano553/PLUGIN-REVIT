@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Gerador de Casas</Name>
+    <Assembly>C:\RevitAddins\RevitHouseGenerator\RevitHouseGenerator.dll</Assembly>
+    <AddInId>6D1D1C43-8A2E-4D6A-9F9E-1DBFBD3A3A20</AddInId>
+    <FullClassName>RevitHouseGenerator.App</FullClassName>
+    <VendorId>GERADOR-CASAS</VendorId>
+    <VendorDescription>Gerador paramétrico de casas para Revit</VendorDescription>
+  </AddIn>
+</RevitAddIns>
