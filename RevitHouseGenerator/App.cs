@@ -7,14 +7,14 @@ public class App : IExternalApplication
 {
     public Result OnStartup(UIControlledApplication application)
     {
-        const string tabName = "Gerador de Casas";
+        const string tabName = "REVITCONSTRUCT";
         try { application.CreateRibbonTab(tabName); } catch { }
 
-        var panel = application.CreateRibbonPanel(tabName, "Projeto Residencial");
+        var panel = application.CreateRibbonPanel(tabName, "REVITCONSTRUCT");
         var assemblyPath = Assembly.GetExecutingAssembly().Location;
         var button = new PushButtonData(
-            "GenerateHouse",
-            "Gerar\nCasa",
+            "REVITCONSTRUCT_GenerateHouse",
+            "REVITCONSTRUCT\nCasa",
             assemblyPath,
             typeof(GenerateHouseCommand).FullName!);
         panel.AddItem(button);
