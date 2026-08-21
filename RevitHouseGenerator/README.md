@@ -1,6 +1,6 @@
-# Gerador de Casas — Revit 2026
+# REVITCONSTRUCT — Revit 2026
 
-MVP de um add-in C# para gerar uma casa térrea retangular diretamente no Revit,
+MVP do add-in REVITCONSTRUCT para gerar uma casa térrea retangular diretamente no Revit,
 sem abrir o Dynamo.
 
 ## Compilação
@@ -21,7 +21,7 @@ compilado. Copie o arquivo `.addin` e o DLL para:
 
 `%AppData%\Autodesk\Revit\Addins\2026`
 
-O plugin aparecerá na aba **Gerador de Casas**.
+O plugin aparecerá na aba **REVITCONSTRUCT**.
 
 ## Próxima evolução
 
