@@ -23,6 +23,14 @@ compilado. Copie o arquivo `.addin` e o DLL para:
 
 O plugin aparecerá na aba **REVITCONSTRUCT**.
 
+## Importante: Dynamo Python
+
+Os arquivos `.cs` deste projeto são C# e não podem ser colados em um nó
+`Python Script` do Dynamo. Para testar a geração pelo Dynamo, use o arquivo
+`Dynamo/REVITCONSTRUCT_GerarCasa.py` em um nó configurado para **Python 3**.
+No plugin profissional, o código C# é compilado no Visual Studio e carregado
+pelo arquivo `.addin`.
+
 ## Próxima evolução
 
 O layout atual valida a geração geométrica. A próxima etapa deve substituir as
